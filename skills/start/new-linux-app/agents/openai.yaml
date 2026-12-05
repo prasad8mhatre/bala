@@ -1,0 +1,3 @@
+interface:
+  display_name: "New Linux App"
+  short_description: "Scaffold a Rust + GTK 4 + Libadwaita + SQLite workspace"

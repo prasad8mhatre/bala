@@ -1,0 +1,5 @@
+interface:
+  display_name: "Build Any Linux App"
+  short_description: "Pick the next skill for a native Linux app"
+policy:
+  allow_implicit_invocation: false

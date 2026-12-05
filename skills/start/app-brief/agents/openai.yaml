@@ -1,0 +1,3 @@
+interface:
+  display_name: "App Brief"
+  short_description: "Turn an idea or spec into a one-page docs/BRIEF.md"

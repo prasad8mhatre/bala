@@ -1,0 +1,3 @@
+interface:
+  display_name: "Distribute"
+  short_description: "Release tarball, Arch/Omarchy PKGBUILD, and Flatpak manifest"

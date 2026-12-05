@@ -1,0 +1,3 @@
+interface:
+  display_name: "Linux OS Integrations"
+  short_description: "XDG Portals, layer-shell, Hyprland IPC, tray, and capture"

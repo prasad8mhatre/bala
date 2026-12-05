@@ -1,0 +1,3 @@
+interface:
+  display_name: "Custom Design Kit"
+  short_description: "Three-tier CSS tokens and custom widgets beyond stock Adwaita"

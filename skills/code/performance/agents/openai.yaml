@@ -1,0 +1,3 @@
+interface:
+  display_name: "Performance"
+  short_description: "Optimize cold start, idle CPU, GtkListView, and GSK rendering"

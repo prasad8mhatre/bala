@@ -1,0 +1,3 @@
+interface:
+  display_name: "Improve Loop"
+  short_description: "Deliver milestone stories autonomously one commit at a time"

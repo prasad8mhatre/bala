@@ -1,0 +1,3 @@
+interface:
+  display_name: "User Stories"
+  short_description: "Write milestone stories with checkable acceptance tags"

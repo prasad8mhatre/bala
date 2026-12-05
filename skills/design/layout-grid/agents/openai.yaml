@@ -1,0 +1,3 @@
+interface:
+  display_name: "4 px Layout Grid"
+  short_description: "Grid lint, runtime widget bounds check, and Cairo overlay"

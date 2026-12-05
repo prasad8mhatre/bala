@@ -1,0 +1,3 @@
+interface:
+  display_name: "Build and Verify"
+  short_description: "Build, snapshot light/dark/Omarchy pages, and check the grid"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Rust & GTK 4"
+  short_description: "Rust 2024, gtk4-rs, libadwaita-rs, and rusqlite rules"

@@ -1,0 +1,24 @@
+{
+  "name": "bala",
+  "description": "Build any Linux app. Agent skills for native Linux apps with Rust, GTK 4, Libadwaita, and SQLite.",
+  "plugins": [
+    {
+      "name": "bala",
+      "source": "./",
+      "description": "Build any Linux app: skills to research, clone, plan, scaffold, design, integrate, optimize, test, and ship native Linux apps with Rust, GTK 4, Libadwaita, Wayland, Hyprland, and Omarchy.",
+      "category": "development",
+      "keywords": [
+        "linux",
+        "rust",
+        "gtk4",
+        "libadwaita",
+        "wayland",
+        "hyprland",
+        "omarchy",
+        "clone",
+        "performance",
+        "skills"
+      ]
+    }
+  ]
+}

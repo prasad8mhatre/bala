@@ -1,0 +1,3 @@
+interface:
+  display_name: "Clone App"
+  short_description: "Capture every screen of a reference app into a screen index"

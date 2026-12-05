@@ -1,0 +1,3 @@
+interface:
+  display_name: "Test Linux App"
+  short_description: "Unit tests, in-app --selftest, AT-SPI, and live IPC checks"

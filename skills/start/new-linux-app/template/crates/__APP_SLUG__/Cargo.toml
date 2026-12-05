@@ -1,0 +1,17 @@
+[package]
+name = "__APP_SLUG__"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "__APP_SLUG__"
+path = "src/main.rs"
+
+[dependencies]
+__APP_SLUG__-core = { path = "../__APP_SLUG__-core" }
+gtk4.workspace = true
+libadwaita.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true

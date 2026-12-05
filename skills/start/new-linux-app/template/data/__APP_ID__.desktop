@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=__APP_NAME__
+Comment=Local-first native Linux app built with BALA
+Exec=__APP_SLUG__
+Icon=__APP_ID__
+Terminal=false
+Categories=Utility;GTK;
+StartupNotify=true
+StartupWMClass=__APP_ID__
+Keywords=__APP_NAME__;__APP_SLUG__;
