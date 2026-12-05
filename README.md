@@ -29,7 +29,7 @@ Rust, GTK 4, and Libadwaita. Wayland, Hyprland, and Omarchy ready. Local SQLite 
 Link BALA's skills into your coding agent (Antigravity, Claude Code, Codex, Gemini CLI):
 
 ```bash
-git clone <your-repo-or-path>/bala
+git clone https://github.com/prasad8mhatre/bala.git
 ./bala/scripts/link-skills.sh
 ```
 
@@ -139,7 +139,7 @@ Links every skill into `~/.gemini/config/skills`, `~/.agents/skills`, and `~/.cl
 <summary><b>Claude Code Plugin</b></summary>
 
 ```text
-/plugin marketplace add <owner>/bala
+/plugin marketplace add prasad8mhatre/bala
 /plugin install bala@bala
 ```
 
@@ -149,7 +149,7 @@ Links every skill into `~/.gemini/config/skills`, `~/.agents/skills`, and `~/.cl
 <summary><b>Codex Plugin</b></summary>
 
 ```bash
-codex plugin marketplace add <owner>/bala
+codex plugin marketplace add prasad8mhatre/bala
 codex plugin add bala@bala
 ```
 

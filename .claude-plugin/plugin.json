@@ -2,6 +2,11 @@
   "name": "bala",
   "version": "1.0.0",
   "description": "Build any Linux app: agent skills to research, clone, plan, scaffold, design, integrate, optimize, test, and ship native Linux apps with Rust, GTK 4, Libadwaita, and SQLite (with first-class Wayland, Hyprland, and Omarchy support).",
+  "author": {
+    "name": "Prasad Mhatre",
+    "url": "https://github.com/prasad8mhatre"
+  },
+  "repository": "https://github.com/prasad8mhatre/bala",
   "license": "MIT",
   "keywords": [
     "linux",

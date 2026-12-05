@@ -1,5 +1,9 @@
 {
   "name": "bala",
+  "owner": {
+    "name": "Prasad Mhatre",
+    "url": "https://github.com/prasad8mhatre"
+  },
   "description": "Build any Linux app. Agent skills for native Linux apps with Rust, GTK 4, Libadwaita, and SQLite.",
   "plugins": [
     {
