@@ -15,7 +15,7 @@ Copyable Rust widget patterns live in [patterns.md](patterns.md).
 2. **Adaptive split chrome**:
    - Multi-page or master-detail apps use `adw::NavigationSplitView` (`sidebar` width 220–260 px + `content`), each wrapped in `adw::ToolbarView` with an `adw::HeaderBar`.
    - Single-purpose utilities (calculator, color picker, timer) skip the sidebar completely: one `adw::ToolbarView` + `adw::HeaderBar` + content.
-   - Tiling WM friendliness (Hyprland / Sway): hide redundant window buttons on the sidebar header (`set_show_end_title_buttons(false)`) and keep minimum window size compact (`760x520` or smaller) so side-by-side tiling never clips controls.
+   - Tiling WM friendliness (Hyprland / Sway): hide redundant window buttons on the sidebar header (`set_show_end_title_buttons(false)`), keep `WINDOW_MIN_WIDTH = 360` (never lock `width_request >= 800`), attach `adw::Breakpoint` (`max-width: 780sp`) to collapse `AdwNavigationSplitView` into a drawer, use `adw::OverlaySplitView` for right-side inspectors, and verify narrow half-tile snapshots (`APP_WINDOW_WIDTH=680 ./tools/snap.sh`) alongside wide snapshots so side-by-side splits never clip controls.
 3. **Omarchy + Freedesktop harmony**:
    - Follow system light/dark (`adw::StyleManager`) by default, and expose **Omarchy live theme** (`~/.local/state/omarchy/current/theme/colors.toml` + `hyprctl` corner rounding) in Settings so tiling desktop users get seamless palette and corner-radius matching.
 4. **Keyboard-first**:

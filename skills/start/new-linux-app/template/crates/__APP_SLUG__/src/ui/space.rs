@@ -19,6 +19,7 @@ impl Space {
 
     pub const WINDOW_WIDTH: i32 = 1040;
     pub const WINDOW_HEIGHT: i32 = 680;
-    pub const WINDOW_MIN_WIDTH: i32 = 760;
-    pub const WINDOW_MIN_HEIGHT: i32 = 520;
+    // Compact minimum size so Hyprland / Sway half-screen and quarter-screen tiles never clip!
+    pub const WINDOW_MIN_WIDTH: i32 = 360;
+    pub const WINDOW_MIN_HEIGHT: i32 = 420;
 }
